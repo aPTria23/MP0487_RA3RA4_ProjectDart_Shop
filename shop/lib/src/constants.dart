@@ -32,7 +32,7 @@ class AppConstants {
   static const String subtotalLabel = 'Subtotal: \$';
   static const String discountLabel = 'Discount ({0}%): -\$';
   static const String finalTotalLabel = 'Final Total: \$';
-  static const String thankYouMessage = 'Thank you for your purchase!';
+  static const String thankYouMessage = 'THANK YOU for your purchase!';
 
   // ===== Cart & Inventory Metrics =====
   static const String totalItemsLabel = 'Total items: ';
