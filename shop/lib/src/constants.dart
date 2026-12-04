@@ -15,7 +15,7 @@ class AppConstants {
   static const String catalogSeparator = '---------------------------';
 
   // ===== Cart Messages =====
-  static const String cartTitle = '--- Your Cart ---';
+  static const String cartTitle = '--- My Cart ---';
   static const String emptyCartMessage = '(Your cart is currently empty)';
   static const String cartSeparator = '-----------------';
   static const String enterProductIdPrompt = 'Enter the Product ID you want to add: ';
